@@ -55,7 +55,7 @@
       }
     },
     "sandwich-rush": {
-      "promoRatio": 0.5,
+      "promoRatio": 0.2,
       "promoMaxPerUser": 1000000,
       "creatives": {
         "gfd-standard-15s-hand": 1
